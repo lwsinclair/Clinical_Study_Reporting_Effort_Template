@@ -1,0 +1,8 @@
+
+  Obs      USUBJID                ACTARM  AGE    AEDECOD                       AESOC  AESTDY  VISITNUM  EXDOSE
+-----  -----------  --------------------  ---  ---------  --------------------------  ------  --------  ------
+    1  01-701-1015  Placebo                63  HEADACHE   Nervous system disorders         5         3       0
+    2  01-701-1015  Placebo                63  NAUSEA     Gastrointestinal disorders      40         4       0
+    3  01-701-1028  Xanomeline High Dose   71  DIZZINESS  Nervous system disorders       170        12      81
+    4  01-701-1033  Xanomeline Low Dose    74  RASH       Skin disorders                  12         3      54
+

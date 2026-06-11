@@ -1,0 +1,55 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Library ADAM assigned path=./adam.
+NOTE: Library ADAMQC assigned path=./adamqc.
+NOTE: DATA adam.adsl
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote adam.adsl (5 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA adamqc.adsl
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote adamqc.adsl (5 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC COMPARE base=adam.adsl compare=adamqc.adsl
+
+NOTE: PROC COMPARE Summary:
+NOTE:   Base observations:    5
+NOTE:   Compare observations: 5
+NOTE:   Matched observations: 5
+NOTE:     - Equal:            4
+NOTE:     - Unequal:          1
+NOTE:   Base only:            0
+NOTE:   Compare only:         0
+NOTE:   Variables compared:   3
+NOTE:   Variables with differences:
+NOTE:     age: 1 differences
+NOTE: 
+NOTE:   All Comparisons (LISTALL):
+NOTE:     usubjid=01-701-1015 | actarm: base=Placebo compare=Placebo [EQUAL]
+NOTE:     usubjid=01-701-1015 | age: base=63 compare=63 [EQUAL]
+NOTE:     usubjid=01-701-1015 | sex: base=F compare=F [EQUAL]
+NOTE:     usubjid=01-701-1023 | actarm: base=Placebo compare=Placebo [EQUAL]
+NOTE:     usubjid=01-701-1023 | age: base=64 compare=64 [EQUAL]
+NOTE:     usubjid=01-701-1023 | sex: base=M compare=M [EQUAL]
+NOTE:     usubjid=01-701-1028 | actarm: base=Xanomeline High Dose compare=Xanomeline High Dose [EQUAL]
+NOTE:     usubjid=01-701-1028 | age: base=71 compare=72 [DIFF] (diff=1.000000)
+NOTE:     usubjid=01-701-1028 | sex: base=M compare=M [EQUAL]
+NOTE:     usubjid=01-701-1033 | actarm: base=Xanomeline Low Dose compare=Xanomeline Low Dose [EQUAL]
+NOTE:     usubjid=01-701-1033 | age: base=74 compare=74 [EQUAL]
+NOTE:     usubjid=01-701-1033 | sex: base=F compare=F [EQUAL]
+NOTE:     usubjid=01-701-1047 | actarm: base=Placebo compare=Placebo [EQUAL]
+NOTE:     usubjid=01-701-1047 | age: base=85 compare=85 [EQUAL]
+NOTE:     usubjid=01-701-1047 | sex: base=F compare=F [EQUAL]
+NOTE: PROC COMPARE return code SYSINFO=4096

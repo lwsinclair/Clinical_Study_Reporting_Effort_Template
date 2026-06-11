@@ -1,0 +1,19 @@
+The COMPARE Procedure
+Comparison of ADAM.ADSL with ADAMQC.ADSL
+Data Set Summary
+Dataset          Created    Observations    Variables
+ADAM.ADSL                              5            4
+ADAMQC.ADSL                            5            4
+Variables Summary
+Number of Variables in Common: 4
+Observation Summary
+Observation       Base    Compare
+First Obs            1          1
+Last Obs             5          5
+Number of Observations in Common: 5
+Number of Observations with Some Compared Variables Unequal: 1
+Values Comparison Summary
+Number of Variables Compared with All Observations Equal: 2
+Number of Variables Compared with Some Observations Unequal: 1
+Variable    Type    N Obs    N Dif    MaxDiff
+age         NUM         5        1       1.00

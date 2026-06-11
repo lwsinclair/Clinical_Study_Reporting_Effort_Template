@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_advs",
+  "source_file": "prod/adam/ADVS.sas",
+  "source_blob_sha": "52884f891bd876350c27ead9e660a064490d6a69",
+  "source_commit": "7af6a37e1d421eb4510b13fd3fd831fa4f04bb0b",
+  "tier": "mock_data",
+  "notes": "ADVS two-way merge of ADSL with SDTM.VS by USUBJID. Mock ADSL + VS supplied; libnames point at the working directory."
+}

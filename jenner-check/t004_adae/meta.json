@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_adae",
+  "source_file": "prod/adam/ADAE.sas",
+  "source_blob_sha": "7f12fd34e8b4ab4679bc5ac3ef0f35b6df3f2202",
+  "source_commit": "7af6a37e1d421eb4510b13fd3fd831fa4f04bb0b",
+  "tier": "mock_data",
+  "notes": "ADAE: merge ADSL with SDTM.AE, derive analysis visit window from AESTDY, PROC SORT, then multi-key merge with SDTM.EX by USUBJID/VISITNUM. Mock SDTM.AE/EX supplied."
+}

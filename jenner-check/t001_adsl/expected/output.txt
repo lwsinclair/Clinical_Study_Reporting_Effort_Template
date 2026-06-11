@@ -1,0 +1,14 @@
+
+  Obs      USUBJID                ACTARM  SEX  AGE
+-----  -----------  --------------------  ---  ---
+    1  01-701-1015  Placebo               F     63
+    2  01-701-1023  Placebo               M     64
+    3  01-701-1028  Xanomeline High Dose  M     71
+    4  01-701-1033  Xanomeline Low Dose   F     74
+    5  01-701-1034  Xanomeline High Dose  F     77
+    6  01-701-1047  Placebo               F     85
+    7  01-701-1057  Xanomeline Low Dose   F     59
+    8  01-701-1097  Xanomeline High Dose  M     68
+    9  01-701-1111  Xanomeline Low Dose   F     82
+   10  01-701-1115  Placebo               M     52
+

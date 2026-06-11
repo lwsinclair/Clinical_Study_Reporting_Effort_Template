@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-11T18:58:09.587923Z",
+  "_captured_run_id": "r_019eb80c86e07ea0b862af9652ef7d4a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote adam.adae (4 rows, 8 columns).",
+    "NOTE: PROC PRINT completed: 4 observations printed, 8 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

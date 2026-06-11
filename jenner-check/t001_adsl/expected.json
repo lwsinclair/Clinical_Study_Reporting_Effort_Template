@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-11T18:57:48.329261Z",
+  "_captured_run_id": "r_019eb80c342571f298958f89d48f9cac",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote adam.adsl (10 rows, 4 columns).",
+    "NOTE: PROC PRINT completed: 10 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

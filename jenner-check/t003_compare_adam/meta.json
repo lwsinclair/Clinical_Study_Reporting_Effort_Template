@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_compare_adam",
+  "source_file": "qc/adam/compare_adam.sas",
+  "source_blob_sha": "ff977ece8c481059d23c003c2b4a97e89e1a68b7",
+  "source_commit": "7af6a37e1d421eb4510b13fd3fd831fa4f04bb0b",
+  "tier": "mock_data",
+  "notes": "Focused PROC COMPARE (prod ADAM.ADSL vs independent ADAMQC.ADSL) -- the heart of the s_compare QC workflow. One AGE value differs so the compare reports a real discrepancy (SYSINFO=4096). Distinct work subdirs per libname."
+}

@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-11T18:58:08.681938Z",
+  "_captured_run_id": "r_019eb80c837774628bf9bab74d0eb716",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE:     age: 1 differences",
+    "NOTE: PROC COMPARE return code SYSINFO=4096"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

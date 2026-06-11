@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_adsl",
+  "source_file": "prod/adam/ADSL.sas",
+  "source_blob_sha": "6d1cac4dec4cbd1b7c93bd060be82b0f1eee6914",
+  "source_commit": "7af6a37e1d421eb4510b13fd3fd831fa4f04bb0b",
+  "tier": "mock_data",
+  "notes": "ADSL DATA step (set from SDTM.DM). Mock SDTM.DM in CDISC pilot (Xanomeline) shape; env-driven domino.sas autoexec replaced by bundle autoexec defining the work-dir libnames."
+}
